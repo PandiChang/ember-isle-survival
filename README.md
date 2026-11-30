@@ -6,7 +6,7 @@
 
 An original 2D canvas survival game built for make.fun's
 [Make the best survival game](https://make.fun/c/best-survival-game-20261130-2200/)
-bounty. You wash up on Ember Isle, a procedurally generated island. Gather by day,
+bounty ([bounty page](https://make.fun/bounty/best-survival-game-20261130-2200)). You wash up on Ember Isle, a procedurally generated island. Gather by day,
 build before dark, and keep the wolves out of the firelight at night.
 
 ## How to play
